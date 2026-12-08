@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
         - name: nginx
-          image: localhost:5001/custom-nginx:v1
+          image: localhost:5001/custom-nginx:v2
           ports:
             - containerPort: 80
